@@ -1,0 +1,226 @@
+/* 
+   Food, LLC Design System
+   Modern, Premium, and Responsive
+*/
+
+:root {
+    --primary-color: #5d5d81; 
+    --accent-color: #ff9fb2;  
+    --text-color: #4a4a4a;
+    --bg-color: #fffdf2;      /* Warm Pastel Cream/Yellow */
+    --section-bg: #ffffff;    
+    --nav-bg: #ffffff;
+    --dropdown-bg: #fff5f8;   
+    --dropdown-border: #ffd1dc;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    line-height: 1.6;
+    padding-top: 0;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+.navbar-brand {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+}
+
+#page-heading {
+    margin: 40px 0;
+    font-size: 3.5rem;
+    color: var(--primary-color);
+    letter-spacing: -1px;
+}
+
+/* Navbar Styling */
+#header-nav {
+    background-color: var(--nav-bg);
+    border: none;
+    border-bottom: 2px solid var(--dropdown-border);
+    border-radius: 0;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.03);
+    margin-bottom: 0;
+    padding: 10px 0;
+}
+
+.navbar-brand {
+    font-size: 2.2rem;
+    color: var(--primary-color) !important;
+    padding: 5px 15px; /* Reduced for logo */
+    display: flex;
+    align-items: center;
+    transition: color 0.3s ease;
+}
+
+#brand-logo {
+    width: 45px;
+    height: 45px;
+    margin-right: 15px;
+    border-radius: 50%;
+    border: 2px solid var(--dropdown-border);
+}
+
+.navbar-brand:hover {
+    color: var(--accent-color) !important;
+}
+
+.navbar-toggle {
+    border: 1px solid var(--dropdown-border);
+    background: var(--bg-color) !important;
+    margin-right: 15px;
+    margin-top: 12px;
+}
+
+.navbar-toggle .icon-bar {
+    background-color: var(--primary-color) !important;
+    height: 3px;
+    border-radius: 2px;
+    width: 25px;
+    transition: all 0.3s ease;
+}
+
+/* Responsive Dropdown Menu (XS only) */
+#main-nav-collapse {
+    background-color: var(--dropdown-bg);
+    border: none;
+    border-top: 2px solid var(--dropdown-border);
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+#nav-list {
+    margin: 0;
+}
+
+#nav-list li {
+    border-bottom: 1px solid var(--dropdown-border);
+}
+
+#nav-list li a {
+    color: var(--primary-color) !important;
+    font-size: 1.3rem;
+    font-weight: 600;
+    padding: 25px;
+    background-color: var(--dropdown-bg);
+    transition: all 0.3s ease;
+}
+
+#nav-list li a:hover {
+    background-color: var(--accent-color) !important;
+    color: white !important;
+}
+
+/* Content Section Styling */
+.menu-item-section {
+    background-color: var(--section-bg);
+    padding: 60px 40px;
+    margin-top: 30px;
+    margin-bottom: 60px;
+    border-radius: 12px;
+    border: 1px solid var(--dropdown-border);
+    min-height: 900px; /* Forces scrolling, multiple sections make it 'really tall' */
+    box-shadow: 10px 10px 0px var(--dropdown-border);
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.menu-item-section h2 {
+    font-size: 2.8rem;
+    margin-bottom: 40px;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    position: relative;
+}
+
+.menu-item-section h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: var(--accent-color);
+    margin: 15px auto;
+    border-radius: 2px;
+}
+
+.menu-item-section p {
+    font-size: 1.3rem;
+    color: var(--text-color);
+    text-align: justify;
+    max-width: 900px;
+    margin: 20px auto 0 auto;
+}
+
+.menu-image-container {
+    margin-bottom: 30px;
+}
+
+.menu-img {
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    border: 3px solid white;
+    max-height: 400px;
+    object-fit: cover;
+}
+
+/* Footer Styling */
+.panel-footer {
+    margin-top: 50px;
+    padding: 35px 0;
+    background-color: var(--primary-color);
+    border-top: 0;
+    color: #f1f1f1;
+}
+
+#hours, #address, #extra-info {
+    line-height: 1.8;
+}
+
+#hours span, #address span {
+    text-transform: uppercase;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    color: var(--accent-color);
+    letter-spacing: 1px;
+}
+
+#footer-note {
+    font-style: italic;
+    color: #bdc3c7;
+    font-size: 0.9em;
+    margin-top: 15px;
+}
+
+footer hr {
+    width: 50%;
+    border-color: rgba(255,255,255,0.1);
+}
+
+/* Spacing refinement for anchor targets */
+section {
+    scroll-margin-top: 20px;
+}
+
+/* Micro-animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#menu-section {
+    animation: fadeIn 0.8s ease-out forwards;
+}
